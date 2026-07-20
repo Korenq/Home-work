@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gallery</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<!--
+
+Не указываю width и height, так как размеры изображения заданы заранее в графическом редакторе.
+
+-->
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+                <li><a href="articles.html">Articles</a></li>
+                <li><a href="#">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Gallery</h1>
+        <p>Welcome to our gallery page! Here you can find a collection of images and media.</p>
+
+        <figure>
+            <a href="https://google.com" target="_blank" rel="noopener noreferrer">
+
+                <picture>
+                    <source media="(min-width: 650px)" srcset="../images/large/kot1large.avif">
+                    <source media="(min-width: 465px)" srcset="../images/small/kot1.avif">
+                    <img src="../images/small/kot1.avif" alt="кот" loading="lazy">
+                </picture>
+            </a>
+            <figcaption>кот1</figcaption>
+        </figure>
+
+        <figure>
+            <a href="https://google.com" target="_blank" rel="noopener noreferrer">
+                <img src="../images/small/kot2.avif" alt="кот2" loading="lazy">
+            </a>
+            <figcaption>кот2</figcaption>
+        </figure>
+        <figure>
+            <a href="https://google.com" target="_blank" rel="noopener noreferrer">
+                <picture>
+                    <source srcset="../images/large/kot3large.avif">
+                    <img src="../images/small/kotweb.webp" loading="lazy" alt="кот3">
+                </picture>
+            </a>
+            <figcaption>кот3</figcaption>
+        </figure>
+    </main>
+
+    <footer>
+        &copy; 2026 My Website. All rights reserved.
+    </footer>
+</body>
+
+</html>

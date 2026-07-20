@@ -1,0 +1,27 @@
+body {
+    color:rgb(165, 42, 42);
+    background-color: rgb(238, 227, 211);
+    margin: 0; 
+    padding: 20px;
+
+}
+header, footer {
+
+  background-color: rgba(165, 42, 42, 0.1); 
+  border: 1px solid rgb(165, 42, 42);
+  padding: 10px;
+  text-align: left;
+  margin: 0;
+}
+ul {
+  margin: 0;
+  padding: 0;
+}
+h1{ 
+    text-align: center;
+   margin : 20px 0;
+}
+
+p {
+    margin: 0;
+}

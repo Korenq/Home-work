@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacts</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#">Contacts</a></li>
+                <li><a href="articles.html">Articles</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+            </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+        <p>If you have any questions or would like to get in touch with us, please fill out the form below:</p>
+
+        <form action="" method="get">
+            <fieldset>
+                <legend>Contact Form</legend>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" placeholder="Your Name" id="name">
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" placeholder="Your Email" required id="email">
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea name="message" placeholder="Your Message" required id="message"></textarea>
+                </div>
+                <div>
+                    <label for="select">Select:</label>
+                    <select name="select" id="select">
+                        <option value="ss">ss123</option>
+                        <option value="dd">dd123</option>
+                        <option value="ff">ff123</option>
+                    </select>
+                </div>
+                <fieldset>
+                    <legend>Gender</legend>
+                    <div>
+                        <label for="male">male:</label>
+                        <input type="checkbox" name="male" id="male" value="male">
+                        <label for="female">female:</label>
+                        <input type="checkbox" name="female" id="female" value="female">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Radio</legend>
+                    <div>
+                        <label for="radio1">Попить?:</label>
+                        <input type="radio" name="radio" id="radio1" value="попить">
+                        <label for="radio2">Покушать?:</label>
+                        <input type="radio" name="radio" id="radio2" value="покушать">
+                    </div>
+                </fieldset>
+            </fieldset>
+            <button type="reset">Reset</button>
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2026 My Website. All rights reserved.
+    </footer>
+</body>
+
+</html>
